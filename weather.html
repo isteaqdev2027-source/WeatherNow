@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherNow - Live Weather</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>🌤️ WeatherNow</h1>
+        <p>Your daily weather companion</p>
+    </header>
+
+    <!-- Main Weather Section -->
+    <main>
+
+       
+<section class="search-section">
+
+    <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter your city..."
+    >
+
+    <button id="searchBtn">Search 🔍</button>
+
+    <button id="locationBtn">
+        📍 My Location
+    </button>
+
+</section>
+
+        <!-- Current Weather -->
+        <section class="weather-card">
+
+            <h2 id="cityName">Kolkata</h2>
+
+            <div class="weather-icon">☀️</div>
+
+            <h1 id="temperature">28°C</h1>
+
+            <p id="description">Sunny</p>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div>
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">65%</h3>
+                </div>
+
+                <div>
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">12 km/h</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Forecast Section -->
+        <section class="forecast-section">
+
+            <h2>5 Day Weather Forecast</h2>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <h3>Monday</h3>
+                    <div>☀️</div>
+                    <p>25°C</p>
+                    <p>Sunny</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tuesday</h3>
+                    <div>☁️</div>
+                    <p>23°C</p>
+                    <p>Cloudy</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wednesday</h3>
+                    <div>🌧️</div>
+                    <p>21°C</p>
+                    <p>Rainy</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Thank You For Visit My Own Website</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
